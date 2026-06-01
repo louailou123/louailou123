@@ -23,12 +23,6 @@ Welcome to my GitHub profile! I'm a passionate developer interested in building 
 - 🔄 Full-Stack Development
 - ⚡ Performance Optimization
 
-## ��� What I Do
-- Build web applications using modern frameworks
-- Design robust backend systems
-- Create responsive frontend interfaces
-- Solve complex system design challenges
-
 ## 📊 GitHub Stats
 ![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=louailou123&show_icons=true&theme=radical)
 
